@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CREATE DATA BASE.md",
+                "file": "B. Requêtes Spécifiques (Obligatoires).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CREATE DATA BASE"
+              "title": "B. Requêtes Spécifiques (Obligatoires)"
             }
           }
         ],
@@ -222,8 +222,12 @@
   },
   "active": "3181c5fe6bee74e5",
   "lastOpenFiles": [
-    "CREATE DATA BASE.pdf",
+    "B. Requêtes Spécifiques (Obligatoires).pdf",
     "CREATE DATA BASE.md",
+    "B. Requêtes Spécifiques (Obligatoires).md",
+    "Untitled.md",
+    "CREATE DATA BASE.pdf",
+    "Requêtes Spécifiques ",
     "```test.md",
     "test",
     "Untitled.canvas",
